@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour and Travel web</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="./img/logo.png" alt="Logo">
+                </div>
+                <ul>
+                    <div class="btn">
+                        <i class="fas fa-times close-btn"></i>
+                    </div>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#choose-place">Tours</a></li>
+                    <li><a href="#top-destination">Destination</a></li>
+                    <li><a href="#travel-counteries">Gallery</a></li>
+                    <li><a href="#footer">Contact</a></li>
+                </ul>
+                <div class="btn">
+                    <i class="fas fa-bars menu-btn"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Slider main container -->
+        <div class="swiper slide-container">
+            <!-- Additional required wrapper -->
+            <div class="slide-content swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="overlay swiper-slide">
+                    <img src="./img/show-case-1.jpg" alt="Showcase 1">
+                    <div class="img-overlay">
+                        <p>Let's Travel the world with us</p>
+                        <h2><span>Discover</span> The World</h2>
+                        
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="overlay swiper-slide">
+                    <img src="./img/show-case-2.jpg" alt="Showcase 2">
+                    <div class="img-overlay">
+                        <p>Let's Travel the world with us</p>
+                        <h2>Discover The World</h2>
+                       
+                    </div>
+                </div>
+                <div class="overlay swiper-slide">
+                    <img src="./img/show-case-3.jpg" alt="Showcase 2">
+                    <div class="img-overlay">
+                        <p>Let's Travel the world with us</p>
+                        <h2>Discover The World</h2>
+                        
+                    </div>
+                </div>
+                <div class="overlay swiper-slide">
+                    <img src="./img/show-case-4.jpg" alt="Showcase 2">
+                    <div class="img-overlay">
+                        <p>Let's Travel the world with us</p>
+                        <h2>Discover The World</h2>
+                        
+                    </div>
+                </div>
+                <div class="overlay swiper-slide">
+                    <img src="./img/show-case-5.avif" alt="Showcase 2">
+                    <div class="img-overlay">
+                        <p>Let's Travel the world with us</p>
+                        <h2>Discover The World</h2>
+                        
+                    </div>
+                </div>
+            </div>
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- Navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+            <!-- Scrollbar -->
+            <div class="swiper-scrollbar"></div>
+        </div>
+    </main>
+    <section id="location-search">
+        <div class="container">
+            <div class="form-wrapper">
+                <form action="#">
+                    <input type="text" placeholder="Where to?" class="form-control">
+                    <select class="form-control">
+                        <option value="Destination">Destination</option>
+                        <option value="Destination">London</option>
+                        <option value="Destination">Paris</option>
+                        <option value="Destination">Maldives</option>
+                        <option value="Destination">Greece</option>
+                    </select>
+                    
+                    <select class="form-control">
+                        <option value="duration">Duration</option>
+                        <option value="day-1">1 Day Tour</option>
+                        <option value="2-4 Days">2-4 Days Tour</option>
+                        <option value="5-7 Days">5-7 Days Tour</option>
+                        <option  value="7+ Days">7+ Days</option>
+                    </select>
+                    <button type="button" class="primary-btn">Search Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+<!--search location closes-->
+<!--about-->
+<section id="about">
+    <div class="container">
+        <div class="about-content-wrapper">
+            <div class="agency-left-side">
+                <p class="heading-normal-txt">The Best Travel Agency</p>
+                <h2 class="headings">DISCOVER THE WORLD </h2>
+                <p class="lead">We are dedicated to making your travel dreams come true. Whether you're looking for a relaxing getaway, an exciting adventure, or a family vacation, we are here to help.Our team is passionate about creating personalized travel experiences that suit your needs and budget. Let us handle the details while you enjoy the journey. 
+                </p><p class="lead">Start your next adventure with us today!</p>
+                <ul>
+                    <li>
+                        <div class="icons">
+                            <i class="fa fa-check"></i>
+                            <p>10 years of Experience</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="icons">
+                            <i class="fa fa-check"></i>
+                            <p>120 Tour Destination</p>
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="icons">
+                            <i class="fa fa-phone-volume"></i>
+                            <p>9345 3241 76</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="agency-right-side">
+                <div class="img">
+                    <img src="./img/about.jpg" alt="About">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+   <!--Popular Place starts-->
+
+<section id="choose-place" >
+    <div class="container">
+        <p class="heading-normal-txt">CHOOSE YOUR PLACE</p>
+        <h2 class="headings">POPULAR <span>Tours </span></h2>
+        <div class="choose-wrapper">
+            <div class="img-left-side">
+                <div class="lg-img">
+                    <img src="./img/maldives.jpg" alt="">
+                    <div class="img-content">
+                        <h2>Maldives Tours</h2>
+                        <div class="hidden-content">
+                           <span><i class="fa fa-clock"></i>10 Days</span> 
+                           <span><i class="fa fa-user"></i>12+</span> 
+                           <span><i class="fa fa-location-dot"></i>Maldives</span> 
+                        </div>
+                    </div>
+                    <div class="price-label">
+                        <p>$5.500</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="img-right-side">
+                <div class="lg-img">
+                    <img src="./img/italy.jpg" alt="">
+                    <div class="img-content">
+                        <h2>Italy Tours</h2>
+                        <div class="hidden-content">
+                            <span><i class="fa fa-clock"></i>10 Days</span> 
+                            <span><i class="fa fa-user"></i>12+</span> 
+                            <span><i class="fa fa-location-dot"></i>Italy</span> 
+                         </div>
+                    </div>
+                    <div class="price-label">
+                        <p>$2.500</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <!--row wise image-->
+
+            <div class="row-wise-img">
+                <div class="lg-img">
+                    <img src="./img/brazil.jpg" alt="">
+                    <div class="img-content">
+                        <h2>Brazil Tours</h2>
+                        <div class="hidden-content">
+                            <span><i class="fa fa-clock"></i>10 Days</span> 
+                            <span><i class="fa fa-user"></i>12+</span> 
+                            <span><i class="fa fa-location-dot"></i>Brazil</span> 
+                         </div>
+                    </div>
+                    <div class="price-label">
+                        <p>$10.500</p>
+                    </div>
+                </div>
+
+                <div class="lg-img">
+                    <img src="./img/france.jpg" alt="">
+                    <div class="img-content">
+                        <h2>France Tours</h2>
+                        <div class="hidden-content">
+                            <span><i class="fa fa-clock"></i>10 Days</span> 
+                            <span><i class="fa fa-user"></i>12+</span> 
+                            <span><i class="fa fa-location-dot"></i>France</span> 
+                         </div>
+                    </div>
+                    <div class="price-label">
+                        <p>$7.450</p>
+                    </div>
+                </div>
+
+                <div class="lg-img">
+                    <img src="./img/greece.jpg" alt="">
+                    <div class="img-content">
+                        <h2>Greece Tours</h2>
+                        <div class="hidden-content">
+                            <span><i class="fa fa-clock"></i>10 Days</span> 
+                            <span><i class="fa fa-user"></i>12+</span> 
+                            <span><i class="fa fa-location-dot"></i>Greece</span> 
+                         </div>
+                    </div>
+                    <div class="price-label">
+                        <p>$2.450</p>
+                    </div>
+                </div>
+
+                <div class="lg-img">
+                    <img src="./img/spain.jpg" alt="">
+                    <div class="img-content">
+                        <h2>Spain Tours</h2>
+                        <div class="hidden-content">
+                            <span><i class="fa fa-clock"></i>10 Days</span> 
+                            <span><i class="fa fa-user"></i>12+</span> 
+                            <span><i class="fa fa-location-dot"></i>Spain</span> 
+                         </div>
+                    </div>
+                    <div class="price-label">
+                        <p>$7.450</p>
+                    </div>
+                </div>
+        </div>
+
+        <!--row wise image ends-->
+
+    </div>
+</section>
+
+<!--popular place ends-->
+
+<!--static counter-->
+
+<section id="static-counter">
+    <div class="container">
+        <div class="static-wrapper">
+            <div class="static-icons">
+                <i class="fa fa-plane-departure"></i>
+                <p class="number" data-ceil="800">800</p>
+                <p class="txt">Booking Flight</p>
+            </div>
+
+            <div class="static-icons">
+                <i class="fa fa-home"></i>
+                <p class="number" data-ceil="500">500</p>
+                <p class="txt">Amazing Tour</p>
+            </div>
+
+            <div class="static-icons">
+                <i class="fa fa-ship"></i>
+                <p class="number" data-ceil="200">200</p>
+                <p class="txt">Cruises Booking</p>
+            </div>
+
+            <div class="static-icons">
+                <i class="fa fa-ticket"></i>
+                <p class="number" data-ceil="200">200</p>
+                <p class="txt">Ticket Booking</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--static counter ends-->
+
+<!--Top Destination-->
+
+<section id="top-destination">
+    <div class="container">
+        <p class="heading-normal-txt">TOP DESTINATION</p>
+        <h2 class="headings">POPULAR <span>DESTINATION</span></h2>
+        <div class="top-destination-wrapper swiper2">
+            <div class="swiper-wrapper">
+            <div class="carousel swiper-slide">
+                <img src="./img/Top Destination maldives.jpg" alt="">
+                <div class="carousel-img-overlay">
+                    <div class="img-content">
+                        <h2><i class="fa fa-location-dot"></i>Maldives</h2>
+                        <div class="hidden-content-carousel">
+                            <span>4 Tour Packages</span>
+                            <a href="#"><span>Explore</span><i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>15% off</p>
+                </div>
+            </div>
+
+            <div class="carousel swiper-slide">
+                <img src="./img/Top Destination canada.jpg" alt="">
+                <div class="carousel-img-overlay">
+                    <div class="img-content">
+                        <h2><i class="fa fa-location-dot"></i>Canada</h2>
+                        <div class="hidden-content-carousel">
+                            <span>3 Tour Packages</span>
+                            <a href="#"><span>Explore</span><i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>$500</p>
+                </div>
+            </div>
+
+            <div class="carousel swiper-slide">
+                <img src="./img/Top Destination greece.jpg" alt="">
+                <div class="carousel-img-overlay">
+                    <div class="img-content">
+                        <h2><i class="fa fa-location-dot"></i>Greece</h2>
+                        <div class="hidden-content-carousel">
+                            <span>8 Tour Packages</span>
+                            <a href="#"><span>Explore</span><i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>New</p>
+                </div>
+            </div>
+
+            <div class="carousel swiper-slide">
+                <img src="./img/Top Destination france.jpg" alt="">
+                <div class="carousel-img-overlay">
+                    <div class="img-content">
+                        <h2><i class="fa fa-location-dot"></i>France</h2>
+                        <div class="hidden-content-carousel">
+                            <span>13 Tour Packages</span>
+                            <a href="#"><span>Explore</span><i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>$1500</p>
+                </div>
+            </div>
+
+            <div class="carousel swiper-slide">
+                <img src="./img/Top Destination dubai.jpg" alt="">
+                <div class="carousel-img-overlay">
+                    <div class="img-content">
+                        <h2><i class="fa fa-location-dot"></i>Dubai</h2>
+                        <div class="hidden-content-carousel">
+                            <span>3 Tour Packages</span>
+                            <a href="#"><span>Explore</span><i class="fa fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>$1000</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+</section>
+
+<!--Top destination ends-->
+
+<!--Video Background-->
+<section id="costa-victoria">
+    <div class="video-bg">
+        <video autoplay muted loop preload="auto">
+            <source src="./img/travel-video.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="container">
+        <div class="video-content">
+        <h2>Costa Victorial Cochin</h2>
+        <span><i class="fa fa-clock"></i>15 Days</span>
+        <span><i class="fa fa-user"></i>12+</span>
+        <span><i class="fa fa-location-dot"></i>Canada</span>
+        </div>
+    </div>
+</section>
+
+<!--video background ends -->
+
+<!--Travel Counteries-->
+
+<section id="travel-counteries">
+    <div class="container">
+        <p class="heading-normal-txt">MOST POPULAR</p>
+        <h2 class="headings">TRAVEL<span>COUNTRIES</span></h2>
+
+
+
+<!--Italy-->
+
+        <div class="travel-countries-wrapper">
+            <div class="countries-content">
+                <h2 class="secondary-headings">ITALY, EUROPE</h2>
+                <p class="lead">
+                    Discover enchanting destinations worldwide with our thoughtfully crafted tours, offering unforgettable experiences. 
+                    From majestic mountains to pristine beaches, let us turn your journey into a remarkable adventure.
+                </p>
+                <ul>
+                    <div class="country-names">
+                        <li><i class="fa fa-location-dot"></i>Rome</li>
+                        <li><i class="fa fa-location-dot"></i>Milan</li>
+                        <li><i class="fa fa-location-dot"></i>San Marino</li>
+                    </div>
+                    <div class="country-names">
+                        <li><i class="fa fa-location-dot"></i>Venice</li>
+                        <li><i class="fa fa-location-dot"></i>Verona</li>
+                        <li><i class="fa fa-location-dot"></i>Parma </li>
+                    </div>
+                    <div class="country-names">
+                        <li><i class="fa fa-location-dot"></i>Perugia</li>
+                        <li><i class="fa fa-location-dot"></i>Florence</li>
+                        <li><i class="fa fa-location-dot"></i>Aosta</li>
+                    </div>
+                </ul>
+                <button type="button" class="primary-btn">All Tours<i class="fa fa-arrow-right"></i></button>
+            </div>
+
+            <div class="slider-content-wrapper swiper3">
+                <div class="swiper-wrapper">
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular rome.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2>Rome</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>05 Days</span>
+                                    <span><i class="fa fa-user"></i>10+</span>
+                                    <span><i class="fa fa-location-dot"></i>Italy</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$1.700</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular venice.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2>Venice</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>02 Days</span>
+                                    <span><i class="fa fa-user"></i>5+</span>
+                                    <span><i class="fa fa-location-dot"></i>Italy</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$1.00</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular parma.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2>Parma</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>6 Days</span>
+                                    <span><i class="fa fa-user"></i>18+</span>
+                                    <span><i class="fa fa-location-dot"></i>Italy</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$0.950</p>
+                        </div>
+                    </div>
+
+
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular perugia.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2>Perugia</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>03 Days</span>
+                                    <span><i class="fa fa-user"></i>8+</span>
+                                    <span><i class="fa fa-location-dot"></i>Italy</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$1.560</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular aosta.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2>Aosta</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>10 Days</span>
+                                    <span><i class="fa fa-user"></i>12+</span>
+                                    <span><i class="fa fa-location-dot"></i>Italy</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$13.750</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!--Italy close-->
+
+    <!--France starts-->
+
+        <div class="france-content">
+            <div class="slider-content-wrapper swiper3">
+                <div class="swiper-wrapper">
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular paris.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2></i>Paris</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>12 Days</span>
+                                    <span><i class="fa fa-user"></i>25+</span>
+                                    <span><i class="fa fa-location-dot"></i>France</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$1.150</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular lyon.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2>Lyon</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>13 Days</span>
+                                    <span><i class="fa fa-user"></i>15+</span>
+                                    <span><i class="fa fa-location-dot"></i>France</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$1.800</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular cannes.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2>Cannes</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>3 Days</span>
+                                    <span><i class="fa fa-user"></i>20+</span>
+                                    <span><i class="fa fa-location-dot"></i>France</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$10.50</p>
+                        </div>
+                    </div>
+
+
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular bordeaux.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2>Bordeaux</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>7 Days</span>
+                                    <span><i class="fa fa-user"></i>8+</span>
+                                    <span><i class="fa fa-location-dot"></i>France</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$12.045</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel swiper-slide">
+                        <img src="./img/most popular nantes.jpg" alt="">
+                        <div class="carousel-img-overlay">
+                            <div class="img-content">
+                                <h2>Nantes</h2>
+                                <div class="hidden-content-carousel">
+                                    <span><i class="fa fa-clock"></i>12 Days</span>
+                                    <span><i class="fa fa-user"></i>12+</span>
+                                    <span><i class="fa fa-location-dot"></i>France</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="price-label">
+                            <p>$9.750</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="countries-content">
+                <h2 class="secondary-headings">FRANCE, EUROPE</h2>
+                <p class="lead">
+                    Explore the world's most stunning destinations with our exciting tours, 
+                    designed to create unforgettable memories. 
+                    From vibrant cities to serene landscapes, we make your travel dreams come true.   </p>
+                <ul>
+                    <div class="country-names">
+                        <li><i class="fa fa-location-dot"></i>Paris</li>
+                        <li><i class="fa fa-location-dot"></i>Orleans</li>
+                        <li><i class="fa fa-location-dot"></i>Nantes</li>
+                    </div>
+                    <div class="country-names">
+                        <li><i class="fa fa-location-dot"></i>Lyon</li>
+                        <li><i class="fa fa-location-dot"></i>Bordeaux</li>
+                        <li><i class="fa fa-location-dot"></i>Toulouse </li>
+                    </div>
+                    <div class="country-names">
+                        <li><i class="fa fa-location-dot"></i>Marseille</li>
+                        <li><i class="fa fa-location-dot"></i>Cannes</li>
+                        <li><i class="fa fa-location-dot"></i>Nice</li>
+                    </div>
+                </ul>
+                <button type="button" class="primary-btn">All Tours<i class="fa fa-arrow-right"></i></button>
+            </div>
+        </div>
+        <!--France ends-->
+    </div> 
+
+</section>
+<!--Travel countries end-->
+
+<!--Travel Blogs-->
+
+<section id="travel-blog">
+    <div class="container">
+        <p class="heading-normal-txt">TRAVEL BLOG</p>
+        <h2 class="headings">TRAVEL <span>EXPERIENCE</span></h2>
+        <div class="top-destination-wrapper swiper2">
+            <div class="swiper-wrapper">
+
+            <div class="swiper-slide blog">
+                <img src="./img/Travel Blog 1.jpg" alt="">
+                <div class="blog-img-overlay">
+                    <div class="blog-img-content">
+                        <h2>Tours</h2>
+                        <p class="lead">Exploring landmarks and hidden gems.</p>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>05 Nov</p>
+                </div>
+            </div>
+
+            <div class="swiper-slide blog">
+                <img src="./img/Travel Blog 2.jpg" alt="">
+                <div class="blog-img-overlay">
+                    <div class="blog-img-content">
+                        <h2>Tours</h2>
+                        <p class="lead">Explore nature's beauty and landscapes.</p>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>15 Nov</p>
+                </div>
+            </div>
+
+            <div class="swiper-slide blog">
+                <img src="./img/Travel Blog 3.jpg" alt="">
+                <div class="blog-img-overlay">
+                    <div class="blog-img-content">
+                        <h2>Tours</h2>
+                        <p class="lead">Beauty of cultures and traditions.</p>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>15 Dec</p>
+                </div>
+            </div>
+
+            <div class="swiper-slide blog">
+                <img src="./img/Travel Blog 4.jpg" alt="">
+                <div class="blog-img-overlay">
+                    <div class="blog-img-content">
+                        <h2>Tours</h2>
+                        <p class="lead">Thrilling adventures beyond the ordinary.</p>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>23 Dec</p>
+                </div>
+            </div>
+
+            <div class="swiper-slide blog">
+                <img src="./img/Travel Blog 5.jpg" alt="">
+                <div class="blog-img-overlay">
+                    <div class="blog-img-content">
+                        <h2>Tours</h2>
+                        <p class="lead">Unforgettable moments, worth sharing.</p>
+                    </div>
+                </div>
+                <div class="price-label">
+                    <p>4 Jan</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    </div>
+</section>
+
+<!--travel blogs ends-->
+
+<!--Testimonials starts-->
+<section id="testimonials">
+    <div class="container">
+        <p class="heading-normal-txt review">TRAVEL BLOG</p>
+        <h2 class="headings">TRAVEL EXPERIENCE</h2>
+        <div class="testimonials-wrapper swiper4">
+            <div class="swiper-wrapper">
+
+                <div class="testimonials-content swiper-slide">
+                    <p class="lead">
+                        <i class="fa-solid fa-quote-left"></i>
+                        Discover enchanting destinations worldwide with our thoughtfully crafted tours, offering unforgettable experiences. From majestic mountains to pristine beaches, let us turn your journey into a remarkable adventure.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </p>
+                    <div class="test-img">
+                        <img src="./img/exp1.png" alt="">
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <p>Nolan White</p>
+                        <p class="guest">Guest Review</p>
+                    </div>
+                </div>
+
+                <div class="testimonials-content swiper-slide">
+                    <p class="lead">
+                        <i class="fa-solid fa-quote-left"></i>
+                        Discover enchanting destinations worldwide with our thoughtfully crafted tours, offering unforgettable experiences. From majestic mountains to pristine beaches, let us turn your journey into a remarkable adventure.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </p>
+                    <div class="test-img">
+                        <img src="./img/exp2.png" alt="">
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <p>Ronaldo kingh</p>
+                        <p class="guest">Guest Review</p>
+                    </div>
+                </div>
+
+                <div class="testimonials-content swiper-slide">
+                    <p class="lead">
+                        <i class="fa-solid fa-quote-left"></i>
+                        Discover enchanting destinations worldwide with our thoughtfully crafted tours, offering unforgettable experiences. From majestic mountains to pristine beaches, let us turn your journey into a remarkable adventure.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </p>
+                    <div class="test-img">
+                        <img src="./img/exp3.png" alt="">
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <p>Isbella</p>
+                        <p class="guest">Guest Review</p>
+                    </div>
+                </div>
+
+                <div class="testimonials-content swiper-slide">
+                    <p class="lead">
+                        <i class="fa-solid fa-quote-left"></i>
+                        Discover enchanting destinations worldwide with our thoughtfully crafted tours, offering unforgettable experiences. From majestic mountains to pristine beaches, let us turn your journey into a remarkable adventure.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </p>
+                    <div class="test-img">
+                        <img src="./img/exp4.png" alt="">
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <p>Riyota</p>
+                        <p class="guest">Guest Review</p>
+                    </div>
+                </div>
+                
+                <div class="testimonials-content swiper-slide">
+                    <p class="lead">
+                        <i class="fa-solid fa-quote-left"></i>
+                        Discover enchanting destinations worldwide with our thoughtfully crafted tours, offering unforgettable experiences. From majestic mountains to pristine beaches, let us turn your journey into a remarkable adventure.
+                        <i class="fa-solid fa-quote-right"></i>
+                    </p>
+                    <div class="test-img">
+                        <img src="./img/exp5.png" alt="">
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <p>Rebeka</p>
+                        <p class="guest">Guest Review</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Testimonials ends-->
+
+<!--footer starts-->
+<footer id="footer" >
+    <div class="container">
+        <div class="footer-content">
+
+            <div class="ft-content">
+                <div class="icon">
+                    <i class="fa fa-phone-volume"></i>
+                </div>
+                <div class="content">
+                    <p class="lead">Call us</p>
+                    <p>+91 789-363-6789</p>
+                </div>
+            </div>
+
+            <div class="ft-content">
+                <div class="icon">
+                    <i class="fa fa-envelope-open"></i>
+                </div>
+                <div class="content">
+                    <p class="lead">Write for us</p>
+                    <p>contactadmin@onlinegio.com</p>
+                </div>
+            </div>
+
+            <div class="ft-content">
+                <div class="icon">
+                    <i class="fa fa-map-location"></i>
+                </div>
+                <div class="content">
+                    <p class="lead">Address</p>
+                    <p>North street ,Sc 15 end Korea</p>
+                </div>
+            </div>
+
+        </div>
+
+            <!--footer content 2nd section-->
+
+            <div class="footer-wrapper">
+                <div class="about">
+                    <div class="img-logo">
+                        <img src="img/logo-light.png" alt=""/>
+                    </div>
+                        <p class="lead">
+                            Roads unknown, horizons near,
+Discovering joy, overcoming fear.
+The map unfolds, the heart takes flight,
+In travel’s embrace, all feels right.
+                        </p>
+                        <div class="social-icons">
+                            <i class="fa-brands fa-facebook"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fa-brands fa-pinterest"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                </div>
+
+                <div class="links">
+                    <h2>Quick Links</h2>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#choose-place">Tour</a></li>
+                        <li><a href="#top-destination">Destination</a></li>
+                        <li><a href="#travel-counteries">Blog</a></li>
+                        <li><a href="#footer">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="subscribe">
+                    <h2>Subscribe</h2>
+                    <p class="lead">Signup for our monthly blog letter to stay informed about adventurous travel and tours.</p>
+                
+                    <form action="#">
+                        <input type="text" placeholder="Email Address">
+                        <button type="button" class="button">Send</button>
+                    </form>
+                </div>
+
+            </div>
+            <div class="footer">
+                <p>&copy; 2024 Online Bookings. All Rights Reserved. </p>
+            </div>
+    </div>
+</footer>
+<!--footer ends-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
